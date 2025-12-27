@@ -1,0 +1,127 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "binary_dir",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-binary_dir-Debug-8c6a94cbfbb3cdcfb81e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.4"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "C:/Users/PC/source/repos/Walnut/vendor/GLFW"
+				},
+				{
+					"build" : "binary_dir/src",
+					"jsonFile" : "directory-binary_dir.src-Debug-4551c04eb828cd9171cd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.4"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "C:/Users/PC/source/repos/Walnut/vendor/GLFW/src",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "imgui_example_glfw_vulkan",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1,
+						2
+					],
+					"name" : "GLFW",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "example_glfw_vulkan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_glfw_vulkan-Debug-c9c66a178050dfc35450.json",
+					"name" : "example_glfw_vulkan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "glfw::@0d9120013b5547956b1a",
+					"jsonFile" : "target-glfw-Debug-4ea10e06558f2b9d50b5.json",
+					"name" : "glfw",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "update_mappings::@0d9120013b5547956b1a",
+					"jsonFile" : "target-update_mappings-Debug-15908436d110dd809ea7.json",
+					"name" : "update_mappings",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/PC/source/repos/Walnut/vendor/imgui/examples/example_glfw_vulkan/out/build/x64-Debug",
+		"source" : "C:/Users/PC/source/repos/Walnut/vendor/imgui/examples/example_glfw_vulkan"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
